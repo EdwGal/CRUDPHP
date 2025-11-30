@@ -17,7 +17,7 @@
     }
     </script>
 
-<div class="alert alert-primary text-center p-3">MANTENIMIENTO DE CONDUCTORES</div>
+<div class="alert alert-primary text-center p-3">MANTENIMIENTO DE CONDUCTORES con GITHUB</div>
 <div class="container-fluid row">
     <form class="col-4 p-3 small" method="POST">
         <h6 class="alert alert-primary text-center text-secondary">Registro de Conductores</h6>
